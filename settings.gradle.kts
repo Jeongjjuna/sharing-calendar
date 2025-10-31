@@ -1,1 +1,1 @@
-rootProject.name = "sharing-calendar"
+rootProject.name = "sharing-planner"

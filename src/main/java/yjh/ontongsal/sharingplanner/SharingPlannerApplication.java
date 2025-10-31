@@ -1,13 +1,13 @@
-package yjh.ontongsal.sharingcalendar;
+package yjh.ontongsal.sharingplanner;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SharingCalendarApplication {
+public class SharingPlannerApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(SharingCalendarApplication.class, args);
+        SpringApplication.run(SharingPlannerApplication.class, args);
     }
 
 }

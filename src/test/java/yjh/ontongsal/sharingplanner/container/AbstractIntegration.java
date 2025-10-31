@@ -1,4 +1,4 @@
-package yjh.ontongsal.sharingcalendar.container;
+package yjh.ontongsal.sharingplanner.container;
 
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.test.context.ActiveProfiles;

@@ -3,11 +3,11 @@ server:
 
 spring:
   application:
-    name: sharing-calendar
+    name: sharing-planner
 
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://localhost:3306/SHARING_CALENDAR_DB
+    url: jdbc:mysql://localhost:3306/SHARING_PLANNER_DB
     username: root
     password: rootpassword
 

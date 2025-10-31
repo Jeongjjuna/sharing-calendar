@@ -7,7 +7,7 @@ plugins {
 
 group = "yjh.ontongsal"
 version = "0.0.1-SNAPSHOT"
-description = "sharing-calendar"
+description = "sharing-planner"
 
 java {
     toolchain {
